@@ -53,14 +53,15 @@ const Hero = () => {
             Hello, I'm an
           </p>
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-bold mb-6">
-            <span className="gradient-text">IoT Developer</span>
+            <span className="gradient-text">Full-Stack Developer</span>
             <br />
             <span className="text-foreground text-2xl sm:text-3xl md:text-4xl font-light">
-              Building Smart Arduino-Based Systems
+              & IoT Technology Enthusiast
             </span>
           </h1>
           <p className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto mb-6">
-            Designing intelligent hardware-software solutions using Arduino, while building scalable web applications.
+            Building scalable web applications and interactive digital experiences, 
+            while integrating intelligent hardware-software solutions through Arduino.
           </p>
 
           <div className="h-10 flex items-center justify-center mb-10">
