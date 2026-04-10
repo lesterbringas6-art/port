@@ -10,7 +10,7 @@ export const skills = [
 export const experiences = [
   {
     role: "IoT Developer",
-    company: "Freelance / Personal Projects",
+    company: "Personal Projects",
     duration: "2023 – Present",
     responsibilities: [
       "Developed Arduino-based IoT systems using sensors and actuators",
@@ -47,47 +47,34 @@ export const techStack = {
 
 export const projects = [
   {
-    title: "Smart Irrigation System",
-    description: "Arduino-based automated irrigation system using soil moisture sensors with real-time monitoring dashboard.",
-    tags: ["Arduino", "Sensors", "React", "Flask"],
-    category: "iot",
-    github: "#",
-    demo: "#",
-  },
-  {
-    title: "IoT Weather Station",
-    description: "Weather monitoring station with temperature, humidity, and pressure sensors connected to a web dashboard.",
-    tags: ["Arduino", "DHT22", "React", "REST API"],
-    category: "iot",
-  },
-  {
-    title: "Inventory Management System",
-    description: "Full-stack web application for managing inventory with role-based access control and reporting.",
+    title: "Electrum: Chords and Song Management System",
+    description: "A Chords and Song Management System is a digital platform designed to organize, store, and manage song lyrics, chords, and musical arrangements while also supporting learning.",
     tags: ["CodeIgniter", "MySQL", "Bootstrap", "REST API"],
     category: "web",
-    github: "#",
+    github: "https://github.com/lesterbringas6-art/elect.git",
   },
   {
-    title: "Sensor Data Analytics",
-    description: "Real-time sensor data visualization platform with historical analysis and alert systems.",
-    tags: ["Flask", "Postgres", "React", "Chart.js"],
+    title: "Student Activity Tracker System",
+    description: "A Student Activity Tracker System is a digital platform designed to monitor, record, and manage student's academic and extracurricular activities.",
+    tags: ["Flask", "MySQL", "Bootstrap"],
     category: "data",
-    demo: "#",
+    github: "https://github.com/lesterbringas6-art/Strack.git",
+
   },
   {
-    title: "Home Automation Controller",
-    description: "Arduino-powered home automation system controlling lights, fans, and appliances via web interface.",
-    tags: ["Arduino", "Relay Module", "Flask", "WebSocket"],
+    title: "Winduino: Arduino-Based Automatic Closing Solar Glass Window",
+    description: "An Arduino-Based Automatic Closing Solar Glass Window is a smart system that uses solar energy and sensors to automatically open and close a glass window.",
+    tags: ["Arduino", "Light Sensor", "Servo Motor"],
     category: "iot",
-    github: "#",
-    demo: "#",
+    github: "https://github.com/lesterbringas6-art/Winduino.git",
+
   },
   {
-    title: "Student Portal",
-    description: "Comprehensive student management portal with attendance tracking and grade management.",
-    tags: ["CodeIgniter", "MySQL", "Tailwind CSS"],
+    title: "Student Management System",
+    description: "A Student Management System is a software application designed to manage and organize student-related information such as enrollment, attendance, grades, and personal records",
+    tags: ["Flask", "MySQL", "Bootstrap"],
     category: "web",
-    github: "#",
+    github: "https://github.com/lesterbringas6-art/SMS.git",
   },
 ];
 
