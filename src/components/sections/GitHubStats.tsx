@@ -2,9 +2,9 @@ import { motion } from "framer-motion";
 import { Github, GitBranch, Star, GitCommit } from "lucide-react";
 
 const stats = [
-  { icon: GitBranch, label: "Repositories", value: "25+" },
-  { icon: Star, label: "Stars Earned", value: "40+" },
-  { icon: GitCommit, label: "Contributions", value: "500+" },
+  { icon: GitBranch, label: "Repositories", value: "10" },
+  { icon: Star, label: "Stars Earned", value: "+" },
+  { icon: GitCommit, label: "Contributions", value: "+" },
 ];
 
 const GitHubStats = () => (
