@@ -86,7 +86,7 @@ export const currentFocus = [
 ];
 
 export const socialLinks = {
-  linkedin: "https://linkedin.com",
-  email: "developer@example.com",
+  linkedin: "www.linkedin.com/in/lester-bringas-993aa93a0",
+  email: "lesterbringas6@gmail.com",
   github: "https://github.com",
 };
