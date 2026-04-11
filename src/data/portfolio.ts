@@ -79,9 +79,9 @@ export const projects = [
 ];
 
 export const currentFocus = [
-  { label: "Arduino Programming", progress: 75, detail: "Advanced sensor integration" },
+  { label: "Arduino Programming", progress: 40, detail: "Advanced sensor integration" },
   { label: "Arduino + Web Integration", progress: 40, detail: "IoT dashboards & APIs" },
-  { label: "React State Management", progress: 60, detail: "Context, Redux patterns" },
+  { label: "React State Management", progress: 55, detail: "Context, Redux patterns" },
   { label: "Tailwind CSS", progress: 70, detail: "Mastering utility-first CSS" },
 ];
 

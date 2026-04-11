@@ -42,7 +42,7 @@ const GitHubStats = () => (
           Connect your GitHub username to display live stats, contribution graph, and top languages.
         </p>
         <a
-          href="https://github.com"
+          href="https://github.com/lesterbringas6-art"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 text-primary hover:underline text-sm font-mono"
